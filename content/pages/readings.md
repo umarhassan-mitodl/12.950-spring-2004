@@ -2,6 +2,8 @@
 content_type: page
 description: This section provides a bibliography of useful and relevant texts for
   the course.
+hide_download: true
+hide_download_original: null
 learning_resource_types:
 - Readings
 ocw_type: CourseSection
@@ -27,4 +29,4 @@ Kantha, Lakshmi H. _Numerical Models of Oceans and Oceanic Processes._ Academic 
 
 Pedlosky, Joseph. _Ocean Circulation Theory._ New York, NY: Springer; 1st ed. Corr. 2nd printing edition, 2004. ISBN: 9783540604891.
 
-A handy quick-reference for some methods is {{% resource_link "7b2d98f0-8336-420b-9a06-b182c748844e" "Numerical Recipes on-line" %}}.
+A handy quick-reference for some methods is [Numerical Recipes on-line](http://numerical.recipes/).

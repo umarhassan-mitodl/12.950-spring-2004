@@ -4,6 +4,8 @@ description: ''
 file: /courses/12-950-atmospheric-and-oceanic-modeling-spring-2004/34edbf4c0a300cd656b365d640025632_ps2_answers.pdf
 file_size: 190217
 file_type: application/pdf
+hide_download: true
+hide_download_original: null
 learning_resource_types:
 - Assignments
 license: https://creativecommons.org/licenses/by-nc-sa/4.0/

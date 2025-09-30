@@ -4,6 +4,8 @@ description: ''
 file: /courses/12-950-atmospheric-and-oceanic-modeling-spring-2004/5984acf0371512ee3950dcc972da536f_lec11.pdf
 file_size: 586978
 file_type: application/pdf
+hide_download: true
+hide_download_original: null
 learning_resource_types:
 - Lecture Notes
 license: https://creativecommons.org/licenses/by-nc-sa/4.0/
